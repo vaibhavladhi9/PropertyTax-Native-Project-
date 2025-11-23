@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\reactnative-app\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\controllers\\propertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\controllers\\propertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\models\\transmast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\models\\transmast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\models\\billtransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\models\\billtransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\backend.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\backend.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|d:\\reactnative-app\\backend\\backend\\models\\propertytax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB22AFE0-DD0C-4675-A86A-5C76CF866AAA}|backend\\backend.csproj|solutionrelative:backend\\models\\propertytax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "backend\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "backend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAADQAAAAAAAAAAAAYwEIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T18:33:53.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PropertyController.cs",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\Controllers\\PropertyController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\PropertyController.cs",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\Controllers\\PropertyController.cs",
+              "RelativeToolTip": "backend\\Controllers\\PropertyController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAD4vzkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:03:43.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\appsettings.json",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\appsettings.json",
+              "RelativeToolTip": "backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T17:01:11.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "backend\\AppDbContext.cs",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\AppDbContext.cs",
+              "RelativeToolTip": "backend\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:00:14.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BillTransaction.cs",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\Models\\BillTransaction.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\BillTransaction.cs",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\Models\\BillTransaction.cs",
+              "RelativeToolTip": "backend\\Models\\BillTransaction.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T16:59:25.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransMast.cs",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\Models\\TransMast.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\TransMast.cs",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\Models\\TransMast.cs",
+              "RelativeToolTip": "backend\\Models\\TransMast.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T16:58:57.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "backend.http",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\backend.http",
+              "RelativeDocumentMoniker": "backend\\backend.http",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\backend.http",
+              "RelativeToolTip": "backend\\backend.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-20T18:33:24.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "backend\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:35:48.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "backend",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\backend.csproj",
+              "RelativeDocumentMoniker": "backend\\backend.csproj",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\backend.csproj",
+              "RelativeToolTip": "backend\\backend.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T18:33:49.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PropertyTax.cs",
+              "DocumentMoniker": "D:\\reactnative-app\\backend\\backend\\Models\\PropertyTax.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\PropertyTax.cs",
+              "ToolTip": "D:\\reactnative-app\\backend\\backend\\Models\\PropertyTax.cs",
+              "RelativeToolTip": "backend\\Models\\PropertyTax.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T16:58:20.787Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
